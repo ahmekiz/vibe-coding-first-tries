@@ -1,0 +1,11 @@
+{
+  "name": "vibe-codding",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "extract": "node extract-pdf-text.js"
+  },
+  "dependencies": {
+    "pdf-parse": "^2.4.5"
+  }
+}
